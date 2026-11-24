@@ -1,0 +1,48 @@
+@charset "UTF-8";
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  min-height: 100vh; padding: 30px 20px; display: flex;
+  justify-content: center; align-items: flex-start;
+  background: #090923; color: #343b45;
+  font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+}
+.profile-card {
+  width: 100%; max-width: 700px; padding: 36px 40px 28px;
+  background: #e9efff; box-shadow: 0 10px 35px rgba(0,0,0,.18);
+}
+.profile-header { margin-bottom: 28px; }
+.eyebrow {
+  margin-bottom: 8px; color: #57928b; font-size: 13px;
+  font-weight: 700; letter-spacing: .18em;
+}
+.profile-header h1 {
+  display: inline-block; padding: 0 5px 4px;
+  background: linear-gradient(transparent 58%, #f4d56c 58%);
+  color: #303744; font-size: clamp(27px, 5vw, 38px);
+  font-weight: 800; letter-spacing: .04em;
+}
+.english-name {
+  margin-top: 7px; color: #57928b; font-size: 13px;
+  font-weight: 700; letter-spacing: .2em;
+}
+.tagline { margin-top: 18px; color: #68727d; font-size: 14px; line-height: 1.8; }
+.profile-section { padding: 19px 0; border-top: 2px solid #92999f; }
+.profile-section h2 { margin-bottom: 11px; color: #303943; font-size: 16px; font-weight: 700; }
+.profile-section p, .profile-section li { color: #68727d; font-size: 14px; line-height: 1.9; }
+.profile-section ul { padding-left: 20px; }
+.member-list li { padding: 2px 0; }
+.member-list strong { color: #414b59; font-size: 15px; }
+.member-list span { margin-left: 12px; color: #68727d; font-size: 13px; }
+.award strong {
+  display: inline-block; margin-left: 5px; padding: 2px 10px;
+  border-radius: 3px; background: #f4d56c; color: #3e3a2e;
+}
+footer {
+  padding-top: 18px; border-top: 2px solid #92999f;
+  color: #57928b; font-size: 11px; font-weight: 700;
+  letter-spacing: .25em; text-align: right;
+}
+@media (max-width: 480px) {
+  body { padding: 16px 12px; }
+  .profile-card { padding: 27px 23px 22px; }
+}
