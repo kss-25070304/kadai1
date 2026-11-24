@@ -25,7 +25,7 @@ body {
   margin-top: 7px; color: #57928b; font-size: 13px;
   font-weight: 700; letter-spacing: .2em;
 }
-.tagline { margin-top: 18px; color: #68727d; font-size: 14px; line-height: 1.8; }
+.tagline { margin-top: 18px; color: #FF4F02; font-size: 14px; line-height: 1.8; }
 .profile-section { padding: 19px 0; border-top: 2px solid #92999f; }
 .profile-section h2 { margin-bottom: 11px; color: #303943; font-size: 20px; font-weight: 700; }
 .profile-section p, .profile-section li { color: #68727d; font-size: 16px; line-height: 1.9; }
