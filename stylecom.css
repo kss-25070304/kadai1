@@ -31,7 +31,7 @@ body {
 .profile-section p, .profile-section li { color: #68727d; font-size: 14px; line-height: 1.9; }
 .profile-section ul { padding-left: 20px; }
 .member-list li { padding: 2px 0; }
-.member-list strong { color: #414b59; font-size: 15px; }
+.member-list strong { color: #414b59; font-size: 17px; }
 .member-list span { margin-left: 12px; color: #68727d; font-size: 13px; }
 .award strong {
   display: inline-block; margin-left: 5px; padding: 2px 10px;
