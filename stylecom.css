@@ -27,8 +27,8 @@ body {
 }
 .tagline { margin-top: 18px; color: #68727d; font-size: 14px; line-height: 1.8; }
 .profile-section { padding: 19px 0; border-top: 2px solid #92999f; }
-.profile-section h2 { margin-bottom: 11px; color: #303943; font-size: 16px; font-weight: 700; }
-.profile-section p, .profile-section li { color: #68727d; font-size: 14px; line-height: 1.9; }
+.profile-section h2 { margin-bottom: 11px; color: #303943; font-size: 20px; font-weight: 700; }
+.profile-section p, .profile-section li { color: #68727d; font-size: 16px; line-height: 1.9; }
 .profile-section ul { padding-left: 20px; }
 .member-list li { padding: 2px 0; }
 .member-list strong { color: #414b59; font-size: 17px; }
